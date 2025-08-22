@@ -1,0 +1,52 @@
+.features {
+  padding: 24px 0 34px;
+}
+
+.features h2 {
+  color: var(--text);
+  margin-bottom: 22px;
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.card {
+  background: var(--card);
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  padding: 22px;
+  text-align: center;
+}
+
+.icon {
+  color: var(--primary);
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.ft-title {
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ft-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

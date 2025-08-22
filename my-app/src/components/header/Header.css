@@ -1,0 +1,53 @@
+.site-header {
+  backdrop-filter: saturate(1.2) blur(6px);
+  background: rgba(0, 0, 0, 0.9);
+  border-bottom: 1px solid #e5e7eb;
+  color: var(--bg);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.hdr {
+  align-items: center;
+  display: flex;
+  height: 64px;
+  justify-content: space-between;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  font-weight: 700;
+  gap: 10px;
+}
+
+.logo {
+  border-radius: 8px;
+  display: grid;
+  height: 28px;
+  place-items: center;
+  width: 28px;
+}
+
+.name {
+  letter-spacing: 0.2px;
+}
+
+.nav {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+}
+
+.browse {
+  border-radius: 8px;
+  border: 1px var(--bg);
+  color: var(--bg);
+  padding: 8px 10px;
+  text-decoration: none;
+}
+
+.welcome {
+  color: var(--bg);
+}

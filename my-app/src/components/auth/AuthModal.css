@@ -1,0 +1,74 @@
+.modal-backdrop {
+  background: rgba(0, 0, 0, 0.55);
+  display: grid;
+  inset: 0;
+  place-items: center;
+  position: fixed;
+  z-index: 100;
+}
+
+.modal {
+  background: var(--bg);
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  padding: 22px;
+  position: relative;
+  width: min(520px, 92vw);
+}
+
+.close {
+  background: #f3f4f6;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  cursor: pointer;
+  height: 32px;
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  width: 32px;
+}
+
+.modal-title {
+  color: var(--text);
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.small {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.error {
+  background: #fee2e2;
+  border-radius: 8px;
+  border: 1px solid #fca5a5;
+  color: #b91c1c;
+  font-size: 13px;
+  padding: 8px 10px;
+}
+
+.switcher {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.link {
+  background: none;
+  border-radius: 6px;
+  border: 0;
+  color: var(--primary);
+  cursor: pointer;
+  padding: 8px;
+  text-decoration: underline;
+}
