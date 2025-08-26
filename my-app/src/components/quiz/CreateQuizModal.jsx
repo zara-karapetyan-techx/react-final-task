@@ -35,7 +35,9 @@ export default function CreateQuizModal({ open, onClose, onGenerate }) {
   const canGenerate = form.topic.trim().length > 0 && !busy;
 
   const handleGenerate = async () => {
-    if (!canGenerate) return;
+    if (!canGenerate) {
+      return;
+    }
     setBusy(true);
     await new Promise((r) => setTimeout(r, 300));
     onGenerate?.({
