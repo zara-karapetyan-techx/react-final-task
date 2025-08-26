@@ -15,7 +15,7 @@ import BrowseQuizzes from "./pages/browse-quiz/BrowseQuizzes";
 import QuizView from "./pages/quiz-view/QuizView";
 
 import "./index.css";
-
+//App
 function HomeShell() {
   const { user } = useAuth();
   const [authOpen, setAuthOpen] = useState(false);
