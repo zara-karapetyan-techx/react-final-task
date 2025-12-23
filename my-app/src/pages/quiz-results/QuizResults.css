@@ -1,0 +1,56 @@
+.qrres-container {
+  margin: 0 auto;
+  max-width: 900px;
+  padding: 36px 0;
+}
+
+.qrres-empty {
+  padding: 40px 0;
+  text-align: center;
+}
+
+.qrres-card {
+  background: var(--bg);
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+  padding: 26px;
+  text-align: center;
+}
+
+.qrres-emoji {
+  font-size: 42px;
+  margin-bottom: 6px;
+}
+
+.qrres-title {
+  margin: 0;
+}
+
+.qrres-score {
+  color: #2563eb;
+  font-size: 42px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.qrres-summary {
+  margin-top: 4px;
+}
+
+.qrres-stats {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 20px;
+}
+
+.qrres-stat-value {
+  font-weight: 700;
+}
+
+.qrres-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 18px;
+}
